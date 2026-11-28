@@ -1,19 +1,3 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""
-Proyecto Final - Procesamiento Digital de Imágenes (PDI)
-=========================================================
-Programa único controlado por un menú en Tkinter.
-
-  * Modo Tiempo Real (webcam): 8 módulos. Se sale de cada uno con la tecla 'q'
-    y se vuelve al menú sin cerrar la aplicación.
-  * Modo Imágenes Estáticas: 3 módulos que piden las imágenes con el
-    explorador de archivos del sistema.
-
-Dependencias:
-    pip install opencv-python numpy matplotlib scikit-image
-(tkinter viene con Python; en Linux: sudo apt install python3-tk)
-"""
 
 import sys
 from contextlib import contextmanager
